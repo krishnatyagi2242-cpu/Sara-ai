@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SARA AI</string>
+    <string name="title_activity_main">SARA AI</string>
+    <string name="package_name">com.saraai.jarvis</string>
+    <string name="custom_url_scheme">com.saraai.jarvis</string>
+    <string name="sara_accessibility_service_description">Allows Sara AI to read visible screen labels and perform taps, scrolls, back navigation, and text entry ONLY when you explicitly enable Smart Touch Control. Sara never auto-enables this permission, blocks password/payment/CAPTCHA bypasses, and shows an active status indicator whenever screen control is running.</string>
+</resources>

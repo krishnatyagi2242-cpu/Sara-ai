@@ -1,0 +1,6 @@
+{
+  "name": "SARA AI — Ultimate Jarvis",
+  "description": "Futuristic JARVIS-style female AI assistant with live voice conversation, persistent memory, phone control, automation routines, security dashboard, and Capacitor Android integration.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.sara_provider_vault.enc
+.sara_vault_key
+server/.usage-telemetry.json
+.backups/
